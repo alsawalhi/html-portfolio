@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moe Sawalhi | Coming Soon</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      font-family: Inter, sans-serif;
+      color: white;
+      background:
+        radial-gradient(circle at top left, rgba(0,255,255,.15), transparent 30%),
+        radial-gradient(circle at bottom right, rgba(0,140,255,.2), transparent 35%),
+        linear-gradient(135deg, #060b14 0%, #0f1725 45%, #1b2638 100%);
+      position: relative;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px);
+      background-size: 45px 45px;
+      opacity: .35;
+    }
+
+    body::after {
+      content: "";
+      position: absolute;
+      width: 900px;
+      height: 900px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,255,255,.08), transparent 70%);
+      filter: blur(40px);
+      animation: pulse 8s ease-in-out infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% {
+        transform: scale(1);
+        opacity: .7;
+      }
+
+      50% {
+        transform: scale(1.12);
+        opacity: 1;
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+      padding: 60px 40px;
+      width: min(92%, 760px);
+      border-radius: 28px;
+      background: rgba(255,255,255,.06);
+      border: 1px solid rgba(255,255,255,.12);
+      backdrop-filter: blur(18px);
+      box-shadow: 0 30px 80px rgba(0,0,0,.45);
+    }
+
+    .tag {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 999px;
+      margin-bottom: 24px;
+      font-size: .85rem;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: #7ee7ff;
+      border: 1px solid rgba(126,231,255,.3);
+      background: rgba(126,231,255,.08);
+      font-family: Orbitron, sans-serif;
+    }
+
+    h1 {
+      font-family: Orbitron, sans-serif;
+      font-size: clamp(3rem, 10vw, 7rem);
+      line-height: .95;
+      letter-spacing: -.04em;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #ffffff 0%, #9fe8ff 50%, #6ab6ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    p {
+      color: #c7d5e5;
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      line-height: 1.8;
+      max-width: 620px;
+      margin: auto;
+    }
+
+    .line {
+      width: 120px;
+      height: 3px;
+      margin: 28px auto;
+      border-radius: 999px;
+      background: linear-gradient(90deg, transparent, #7ee7ff, transparent);
+      box-shadow: 0 0 20px rgba(126,231,255,.6);
+    }
+
+    .footer {
+      margin-top: 28px;
+      color: #7f93ac;
+      font-size: .9rem;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="tag">Moe Sawalhi</div>
+
+    <h1>About Me<br>Coming Soon</h1>
+
+    <div class="line"></div>
+
+    <p>
+      Building a modern portfolio focused on cloud infrastructure, DevOps, systems engineering, and network operations.
+    </p>
+
+    <div class="footer">
+      Resume Website In Progress
+    </div>
+  </div>
+</body>
+</html>
